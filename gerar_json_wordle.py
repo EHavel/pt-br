@@ -21,7 +21,7 @@ def consolidar_palavras():
         'words/conjugações',
         'words/continentes',
         'words/estados-br',
-        'words/icf',
+        # 'words/icf',
         'words/lexico',
         'words/paises',
         'words/verbos'
