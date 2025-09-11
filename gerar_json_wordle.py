@@ -24,7 +24,8 @@ def consolidar_palavras():
         # 'words/icf',
         'words/lexico',
         'words/paises',
-        'words/verbos'
+        'words/verbos',
+        'words/br-utf8'
     ]
     
     total_palavras = 0
@@ -178,7 +179,7 @@ def gerar_json_palavras(tamanho_alvo, palavras_unicas, palavras_inadequadas):
         "metadata": {
             "total": len(palavras_json),
             "word_size": tamanho_alvo,
-            "version": "1.1"
+            "version": "1.2"
         },
         "words": palavras_json
     }
